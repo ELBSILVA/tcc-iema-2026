@@ -854,7 +854,7 @@ function excluirJa(col, id) {
   render();
 }
 
-load(); lerLink(); render(); abrirLinkPendente();
+load(); DB.sessao = null; save(); lerLink(); render(); abrirLinkPendente();   // sempre abre na tela de login
 (function splash(){ const s = document.createElement('div'); s.id = 'splash';
   s.innerHTML = '<img src="logo_iema.png" alt="IEMA"><div class="ap">' + ICON.replace('width="34" height="34"','width="44" height="44"') + '<div>IEMA <span>Organiza</span></div></div><div class="ld"><i></i></div><div style="font-size:11px;letter-spacing:2px;color:#8a84b5;font-weight:600">ESTUDE. ORGANIZE. CONQUISTE.</div>';
   document.body.appendChild(s); setTimeout(() => { s.style.opacity = 0; setTimeout(() => s.remove(), 450); }, 1500); })();

@@ -713,7 +713,7 @@ TELAS.usuarios = u => `${voltarBtn(ic('users')+' Usuários')}${DB.users.map(x =>
 function novoUser() { const n = $('#nn').value.trim(), l = $('#nl').value.trim().toLowerCase(); if (!n || !l) return toast('Preencha nome e usuário.'); if (DB.users.some(x => x.login === l)) return toast('Esse usuário já existe.');
   DB.users.push({id:uid(), nome:n, login:l, senha:$('#ns').value.trim() || '1234', perfil:$('#np').value, cargo:$('#nc').value.trim() || ($('#np').value==='cozinha'?'Cozinha':'Gestão')}); save(); toast('✔ Usuário cadastrado! Login: ' + l); render(); }
 
-load(); render();
+load(); DB.sessao = null; save(); render();   // sempre abre na tela de login
 (function splash(){ const s = document.createElement('div'); s.id = 'splash';
   s.innerHTML = '<img src="logo_iema.png" alt="IEMA"><div class="ap">' + ICON.replace('width="34" height="34"','width="46" height="46"') + '<div>Stock<span>Tech</span></div></div><div class="ld"><i></i></div><div style="font-size:11px;letter-spacing:2px;color:#8a93a0;font-weight:600">CONTROLE DE ESTOQUE</div>';
   document.body.appendChild(s); setTimeout(() => { s.style.opacity = 0; setTimeout(() => s.remove(), 450); }, 1500); })();
