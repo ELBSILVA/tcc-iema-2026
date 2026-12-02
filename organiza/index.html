@@ -358,8 +358,8 @@ function renderLogin() {
    <img class="logo" src="logo_iema.png" alt="IEMA">
    <div style="display:flex;justify-content:center;align-items:center;gap:8px;margin:10px 0 2px">${ICON}<b style="font-size:24px">IEMA <span style="color:var(--b)">Organiza</span></b></div>
    <div class="note" style="margin:0 0 16px">Sua rotina escolar mais organizada.</div>
-   <div class="card"><label class="lbl" style="margin-top:0">Usuário</label><input id="lu" autocomplete="off" placeholder="Digite seu usuário">
-   <label class="lbl">Senha</label><input id="ls" type="password" placeholder="Digite sua senha" onkeydown="if(event.key==='Enter')entrar($('#lu').value,this.value)">
+   <div class="card"><label class="lbl" style="margin-top:0">Usuário</label><input id="lu" autocomplete="off" placeholder="Digite seu usuário" value="lucas">
+   <label class="lbl">Senha</label><input id="ls" type="password" placeholder="Digite sua senha" value="1234" onkeydown="if(event.key==='Enter')entrar($('#lu').value,this.value)">
    <button class="btn" onclick="entrar($('#lu').value,$('#ls').value)">Entrar</button></div>
    <div class="note">Não tem conta? Peça à <b>gestão</b> ou ao seu <b>professor</b> para cadastrar você.<br>Protótipo (MVP) — TCC IEMA 2026 • Grupo 1 • IEMA Pleno Coroatá</div></div>`;
 }

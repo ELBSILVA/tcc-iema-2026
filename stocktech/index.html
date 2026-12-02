@@ -449,8 +449,8 @@ function renderLogin() {
     <div class="rod">Protótipo (MVP) — TCC IEMA 2026 • Grupo 2 • IEMA Pleno Coroatá</div></aside>
    <main class="lpc-b"><div class="lpc-box">
     <h1>Entrar no sistema</h1><div class="sub">Digite seu usuário e sua senha.</div>
-    <div class="lpc-form"><div><label>Usuário</label><input id="lu" autocomplete="off" placeholder="Digite seu usuário"></div>
-     <div><label>Senha</label><input id="ls" type="password" placeholder="Digite sua senha" onkeydown="if(event.key==='Enter')entrar($('#lu').value,this.value)"></div>
+    <div class="lpc-form"><div><label>Usuário</label><input id="lu" autocomplete="off" placeholder="Digite seu usuário" value="zeze"></div>
+     <div><label>Senha</label><input id="ls" type="password" placeholder="Digite sua senha" value="1234" onkeydown="if(event.key==='Enter')entrar($('#lu').value,this.value)"></div>
      <button class="btn" onclick="entrar($('#lu').value,$('#ls').value)">Entrar</button></div>
     <div class="note">Não tem acesso? Peça à gestão da escola para cadastrar você. • F8 encerra o simulador</div>
    </div></main></div>`;
