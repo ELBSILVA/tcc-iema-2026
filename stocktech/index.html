@@ -577,7 +577,6 @@ TELAS.saida = u => {
   const lista = DB.alimentos.filter(a => saldo(a.id) > 0).sort((a,b) => (saiQtd[b.id]?1:0) - (saiQtd[a.id]?1:0) || mediaRef(b.id) - mediaRef(a.id));
   return `${voltarBtn(ic('out')+' Registrar saída')}
    <div class="seg">${REF.map(r => `<button class="${saiRef===r?'on':''}" onclick="saiRef='${r}';render()">${r}</button>`).join('')}</div>
-   <button class="btn rapida" style="margin:0 0 10px" onclick="saiQtd={};preencherMedia();render()">⚡ Preencher com a média do ${saiRef.toLowerCase()}</button>
    <div class="card" style="padding:4px 10px">${lista.map(a => { const s = saldo(a.id), q = saiQtd[a.id] || 0, f = s - q, md = mediaRef(a.id);
      const un = saiUn[a.id] || a.unidade, fu = fatorUn(a, un), ops = opcoesUn(a);
      return `<div class="li">${imgAl(a)}<div style="flex:1;min-width:0"><div class="ttl">${esc(a.nome)}${chipVal(a)}</div><div class="sub">tem ${fmt(s)} ${a.unidade}${md ? ` • média ${fmt(md)} ${a.unidade}/${saiRef.toLowerCase()}` : ''}</div>
